@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+opencv-python
+numpy
+pillow
+pydantic
+scikit-learn
+scipy
+tqdm
+matplotlib
+decord
+soundfile
